@@ -5,7 +5,7 @@
     "Some PeerTube versions also require manual migration scripts to be run after upgrading (see the IMPORTANT NOTES in PeerTube's CHANGELOG). Version bumps need to check for those and add them to `peertube_manual_migration_scripts` in `vars/main.yml`."
   ],
   "extends": [
-    "github>mother-of-all-self-hosting/renovate-config#v1.3.0"
+    "github>mother-of-all-self-hosting/renovate-config#v1.4.0"
   ],
   "packageRules": [
     {
